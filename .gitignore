@@ -1,0 +1,14 @@
+# Laragon & Windows files
+.htaccess
+Thumbs.db
+Desktop.ini
+
+# Folder dependencies (biar gak berat)
+/vendor/
+/node_modules/
+
+# Environment variables (Berisi password database kamu)
+.env
+
+# Log files
+*.log
